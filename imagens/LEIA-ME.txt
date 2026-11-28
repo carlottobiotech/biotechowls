@@ -1,2 +1,0 @@
-Coloque aqui as imagens de capa dos jogos (ex.: aminorush.png, organofinder.png, pangenoma.png, fisioquest.png, biodata.png).
-Se a imagem não estiver presente, o portal exibirá automaticamente o ícone padrão do jogo.
