@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>BioTech Owls</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <!-- Fundo interativo em HTML5 Canvas -->
+  <canvas id="bg-canvas" aria-hidden="true"></canvas>
+
+  <header class="portal-header">
+    <div class="container">
+      <span class="badge">Jogos Educativos</span>
+      <h1>Biotech Owls 🦉</h1>
+      <p class="subtitle">
+       
+      </p>
+
+      <div class="controls">
+        <input
+          type="search"
+          id="search-input"
+          placeholder="Buscar jogo ou tema..."
+          aria-label="Buscar jogo"
+        />
+        <div id="filter-buttons" class="filter-group" role="group" aria-label="Filtrar por área">
+          <!-- Botões gerados dinamicamente via JS -->
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <section id="games-grid" class="games-grid" aria-live="polite">
+      <!-- Cards gerados dinamicamente via JS -->
+    </section>
+  </main>
+
+  <footer class="portal-footer">
+    <div class="container">
+      <p>Portal de Jogos Educativos da Biotech UFRGS. Biotech Owls</p>
+    </div>
+  </footer>
+
+  <script type="module" src="js/main.js"></script>
+</body>
+</html>
